@@ -82,7 +82,7 @@ def compute_failure(keyword: str) -> list:
             f[s + 1] = 0       # f(s+1) = 0
 
     return f
-
+#what does it means t=1 in s=2? that rn my longests prefix-suffix i know is length 1
 
 def print_failure_table(keyword: str, f: list) -> None:
     """

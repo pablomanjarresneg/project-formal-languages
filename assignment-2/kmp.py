@@ -128,7 +128,7 @@ def kmp_search_verbose(text: str, keyword: str) -> bool:
     print()
 
     s = 0  # Number of characters matched
-
+    # i is the postion in text and the s is the number of characters matched in keyword that is why s=n
     for i in range(1, m + 1):
         a_i = text[i - 1]  # current text character (a[i] in 1-indexed)
 
